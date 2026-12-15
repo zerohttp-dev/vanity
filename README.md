@@ -1,5 +1,7 @@
 # zerohttp-vanity
 
+[![CI](https://github.com/zerohttp-dev/vanity/actions/workflows/ci.yaml/badge.svg)](https://github.com/zerohttp-dev/vanity/actions/workflows/ci.yaml)
+
 Cloudflare Worker that serves the `go-import` meta tags for the zerohttp module
 paths on `go.zerohttp.dev`.
 
