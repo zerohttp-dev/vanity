@@ -27,11 +27,13 @@ jobs:
         with:
           node-version: '26.x'
           check-latest: true
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
 
       - name: Check worker syntax
         run: node --check worker.js
 
-      - name: Validate Worker bundle
-        env:
-          WRANGLER_HIDE_BANNER: 'true'
-        run: npx --yes wrangler@4.173.1 deploy --dry-run --outdir dist
+      - name: Build worker
+        run: npm run build

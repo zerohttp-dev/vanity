@@ -1,7 +1,0 @@
-name = "zerohttp-vanity"
-main = "worker.js"
-compatibility_date = "2026-12-01"
-
-routes = [
-  { pattern = "go.zerohttp.dev", custom_domain = true }
-]
