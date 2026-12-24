@@ -1,5 +1,6 @@
 const targets = [
   ["zerohttp/v2", "https://github.com/zerohttp-dev/zerohttp"],
+  ["client", "https://github.com/zerohttp-dev/zerohttp"],
   ["contrib", "https://github.com/zerohttp-dev/contrib"],
   ["config/v2", "https://github.com/zerohttp-dev/config"],
   ["starter", "https://github.com/zerohttp-dev/starter"],
