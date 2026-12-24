@@ -10,6 +10,7 @@ paths on `go.zerohttp.dev`.
 | Prefix | Repository |
 |---|---|
 | `go.zerohttp.dev/zerohttp/v2` | `https://github.com/zerohttp-dev/zerohttp` |
+| `go.zerohttp.dev/client` | `https://github.com/zerohttp-dev/zerohttp` |
 | `go.zerohttp.dev/contrib` | `https://github.com/zerohttp-dev/contrib` |
 | `go.zerohttp.dev/config/v2` | `https://github.com/zerohttp-dev/config` |
 | `go.zerohttp.dev/starter` | `https://github.com/zerohttp-dev/starter` |
@@ -53,7 +54,7 @@ itself is free.
 Prefix check, which works as soon as TLS is live:
 
 ```sh
-for p in zerohttp/v2 contrib config/v2 starter example-fullstack example-gateway example-edge-cache example-jobs; do
+for p in zerohttp/v2 client contrib config/v2 starter example-fullstack example-gateway example-edge-cache example-jobs; do
   echo "== $p"
   curl -fsS "https://go.zerohttp.dev/$p?go-get=1" | grep -o '<meta name="go-import"[^>]*>'
 done
