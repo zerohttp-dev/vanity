@@ -42,12 +42,15 @@ itself is free.
 2. Deploy the worker:
 
    ```sh
-   npx wrangler login
-   npx wrangler deploy
+   npm ci
+   npx cf auth login
+   npx cf deploy
    ```
 
-   `wrangler.toml` declares the `go.zerohttp.dev` custom domain, so Cloudflare
-   creates the DNS record and certificate.
+   `cloudflare.config.ts` declares the `go.zerohttp.dev` custom domain, so
+   Cloudflare creates the DNS record and certificate. `cf` delegates local
+   builds to the pinned Wrangler dev dependency; `npm run build` and
+   `npm run dev` use the same configuration.
 
    To do it in the dashboard instead: create a Worker, paste `worker.js`,
    open Settings, Domains and Routes, and add `go.zerohttp.dev` as a custom
