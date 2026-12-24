@@ -10,7 +10,7 @@ paths on `go.zerohttp.dev`.
 | Prefix | Repository |
 |---|---|
 | `go.zerohttp.dev/zerohttp/v2` | `https://github.com/zerohttp-dev/zerohttp` |
-| `go.zerohttp.dev/client` | `https://github.com/zerohttp-dev/zerohttp` |
+| `go.zerohttp.dev/client` | `https://github.com/zerohttp-dev/zerohttp` (`client/` subdirectory) |
 | `go.zerohttp.dev/contrib` | `https://github.com/zerohttp-dev/contrib` |
 | `go.zerohttp.dev/config/v2` | `https://github.com/zerohttp-dev/config` |
 | `go.zerohttp.dev/starter` | `https://github.com/zerohttp-dev/starter` |
@@ -23,6 +23,10 @@ Every path under a prefix serves the same tag, so package imports such as
 `go.zerohttp.dev/contrib/middleware/cache/redis/v2` and
 `go.zerohttp.dev/zerohttp/v2/middleware` resolve. Go re-fetches the prefix URL
 and verifies that it serves the same tag. No domain-wide tag is served.
+
+The client runtime is a nested module in the `client/` directory. Its
+`go-import` tag uses the optional subdirectory field, so resolving
+`go.zerohttp.dev/client/v2` requires Go 1.27 or newer.
 
 ## Deploy
 
